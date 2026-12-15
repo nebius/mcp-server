@@ -1,5 +1,7 @@
 # [Beta] Nebius MCP Server
 
+> **Deprecated for local agent harnesses:** Connect your local agent to the remote [Nebius MCP Gateway](https://docs.nebius.com/ai-agents/mcp-gateway) for simpler setup and authorization. The MCP Gateway also gives you more control over which tools the agent can see and which actions it can execute through MCP.
+
 This service allows AI agents and assistants to fetch documentation for the Nebius services and execute Nebius CLI commands through the Model Context Protocol.
 
 ## Disclaimer
